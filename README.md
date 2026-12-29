@@ -18,4 +18,6 @@ flowchart LR
 
 ---
 
-*Portfolio showcase. No source code or customer data is included here. A demo and technical discussion are available on request.*
+## 🔒 Source code
+
+The **full source code of this project exists and is kept in a private repository**. This page is the public overview. I can show the code and a live demo during an interview.
